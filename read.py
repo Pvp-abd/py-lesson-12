@@ -1,0 +1,5 @@
+file=open("bucket-list.txt", "r")
+content =file.read()
+print("\n=== My bucket list===")
+print(content)
+file.close()

@@ -1,0 +1,6 @@
+file=open("bucket-list.txt", "r")
+content =file.readlines()
+print("\n=== My bucket list===")
+print ("number of lines are ",len(content))
+print(content)
+file.close()

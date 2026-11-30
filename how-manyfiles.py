@@ -1,0 +1,5 @@
+file=open("bucket-list.txt","a")
+file.write("6.go homebe sad because you dont have any money left")
+file.write("7.get 5 more jobs to be a millioner\n")
+file.write("then its april agin so you need to pay taxes and be sad again")
+file.close()
